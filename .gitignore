@@ -1,0 +1,16 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.rsuser
+
+# Course documents (may contain personal information)
+*.docx
+
+# OS files
+Thumbs.db
+.DS_Store
